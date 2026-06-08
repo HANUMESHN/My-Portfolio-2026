@@ -122,7 +122,7 @@ export default function Hero() {
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
               Hi, I'm{' '}
-              <span className="gradient-text block sm:inline">N Hanumesh</span>
+              <span className="gradient-text block sm:inline">N HANUMESH</span>
             </h1>
 
             <div className="flex items-center gap-2 mb-6 h-10">
@@ -188,9 +188,9 @@ export default function Hero() {
           <div className="flex justify-center lg:justify-end">
             <div className="relative float-anim">
               <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-blue-600/20 to-cyan-500/20 blur-xl scale-110" />
-              <div className="relative w-64 h-64 sm:w-80 sm:h-80 rounded-2xl overflow-hidden border-2 border-blue-500/30">
+              <div className="relative w-64 h-64 sm:w-80 sm:h-80 rounded-full overflow-hidden border-4 border-blue-500/40">
                 <img
-                  src="/WhatsApp_Image_2026-05-25_at_12.43.51_PM.jpeg"
+                  src="/IMG_20250925_171032.jpg"
                   alt="N Hanumesh"
                   className="w-full h-full object-cover object-top"
                 />

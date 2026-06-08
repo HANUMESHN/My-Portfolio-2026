@@ -35,7 +35,7 @@ export default function About() {
           {/* Left */}
           <div className="reveal space-y-5">
             <p className="text-slate-300 text-base leading-relaxed">
-              I'm a final-year Computer Science student at{' '}
+              I'm a Computer Science graduate at{' '}
               <span className="text-blue-400 font-medium">RNS Institute of Technology</span>,
               Bengaluru, specializing in AI & Machine Learning. I'm deeply passionate about
               building robust backend systems that power intelligent applications.
