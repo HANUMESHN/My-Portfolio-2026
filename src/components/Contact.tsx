@@ -29,14 +29,14 @@ export default function Contact() {
     {
       icon: <Mail size={18} className="text-blue-400" />,
       label: 'Email',
-      value: 'hanumeshnayak159@gmail.com',
-      href: 'mailto:hanumeshnayak159@gmail.com',
+      value: 'hanumesh8547@gmail.com',
+      href: 'mailto:hanumesh8547@gmail.com',
     },
     {
       icon: <Linkedin size={18} className="text-blue-400" />,
       label: 'LinkedIn',
       value: 'hanumesh-nayak-183699264',
-      href: 'https://www.linkedin.com/in/hanumesh-nayak-183699264',
+      href: 'https://www.linkedin.com/in/hanumesh-nayak',
     },
     {
       icon: <Github size={18} className="text-blue-400" />,

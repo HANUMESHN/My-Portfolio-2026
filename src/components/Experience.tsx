@@ -151,10 +151,10 @@ export default function Experience() {
                 Actively seeking Backend Developer or AI Engineer roles. Available immediately after graduation (2026).
               </p>
               <a
-                href="mailto:hanumeshnayak159@gmail.com"
+                href="mailto:hanumesh8547@gmail.com"
                 className="mt-3 inline-block text-xs text-blue-400 hover:underline"
               >
-                hanumeshnayak159@gmail.com
+                hanumesh8547@gmail.com
               </a>
             </div>
           </div>

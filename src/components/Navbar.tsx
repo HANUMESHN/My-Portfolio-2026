@@ -61,7 +61,7 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href="/Hanumesh_BAI.pdf"
+              href="/Hanumesh_resume_BAI.pdf"
               download
               className="ml-3 px-4 py-2 text-sm font-medium btn-primary text-white rounded-md"
             >
@@ -93,7 +93,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="/Hanumesh_BAI.pdf"
+            href="/Hanumesh_resume_BAI.pdf"
             download
             className="mt-3 block text-center px-4 py-2 text-sm font-medium btn-primary text-white rounded-md"
           >

@@ -35,7 +35,7 @@ export default function Footer() {
               <Linkedin size={15} />
             </a>
             <a
-              href="mailto:hanumeshnayak159@gmail.com"
+              href="mailto:hanumesh8547@gmail.com"
               className="w-8 h-8 rounded-lg glass flex items-center justify-center text-slate-400 hover:text-cyan-400 transition-colors"
               aria-label="Email"
             >
@@ -58,7 +58,7 @@ export default function Footer() {
           <a href="#experience" className="hover:text-slate-400 transition-colors">experience</a>
           <a href="#certifications" className="hover:text-slate-400 transition-colors">certifications</a>
           <a href="#contact" className="hover:text-slate-400 transition-colors">contact</a>
-          <a href="/Hanumesh_BAI.pdf" download className="hover:text-blue-400 transition-colors">resume.pdf</a>
+          <a href="/Hanumesh_resume_BAI.pdf" download className="hover:text-blue-400 transition-colors">resume.pdf</a>
         </div>
       </div>
     </footer>
